@@ -77,6 +77,7 @@ Through this project, I gained hands-on experience in:
 
 ## Author
 
-Abdullah Saeed - 2026
+@ Abdullah Saeed - 2026
+
 Aspiring Data Engineer
 
